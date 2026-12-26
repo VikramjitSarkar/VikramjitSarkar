@@ -50,7 +50,7 @@ My own tests on one PC: RTX 4080 SUPER 16GB and 32GB RAM, 4-bit files. The [V AI
 
 <br>
 
-You need [llama.cpp](https://github.com/ggml-org/llama.cpp/releases), build b13043 or newer. These settings are for a 16GB graphics card with 32GB RAM.
+You need [llama.cpp](https://github.com/ggml-org/llama.cpp/releases), build b13043 or newer. These are the settings from my PC. Change them freely for yours. The model does not have to fit on your graphics card, because llama.cpp shares it with your RAM and SSD.
 
 ```bash
 hf download bikramjitsarkar/V-AI-35B-A3B-GGUF V-AI-35B-A3B-v2-Q4_K_M.gguf --local-dir .
@@ -66,7 +66,7 @@ Then open `http://localhost:8080` and start chatting.
 
 ## Vikram-MTP
 
-Vikram-MTP is a 1 GB helper file for 16GB graphics cards. It guesses the next words and the main model checks every guess, so the text comes out faster. It works with V AI and with its base model.
+Vikram-MTP is a 1 GB helper file. It guesses the next words and the main model checks every guess, so the text comes out faster. It works with V AI and with its base model.
 
 | Code test on an RTX 4080 SUPER 16GB | Speed |
 |---|:---:|
