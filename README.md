@@ -1,102 +1,105 @@
-# Hi, I'm Vikramjit 👋
+<div align="center">
 
-**Software developer & local AI researcher. Big models, everyday hardware, honest numbers.**
+<a href="https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B"><img src="assets/v-ai-banner.png" alt="V AI: a fast coding AI that runs on your own PC. 35B model, 1M token context, reads images." width="100%"/></a>
 
-I research new open AI models and how to run them on normal machines: a **MacBook Pro M5 (32GB)** and an **RTX 4080 SUPER PC (16GB VRAM + 32GB RAM)**. Every test is published with the real results: tokens per second, memory use, crashes and the fixes. Before AI, I spent years building mobile and web apps (Flutter, iOS, Android, web), and I still build them, now with AI in the loop.
+# Vikramjit Sarkar
 
-[![YouTube](https://img.shields.io/badge/YouTube-IamVikramjit-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@IamVikramjit)
-[![Website](https://img.shields.io/badge/Website-vikramjitsarkar.github.io-e0915a?logo=googlechrome&logoColor=white)](https://vikramjitsarkar.github.io)
-[![X](https://img.shields.io/badge/X-@VikramjitSarkar-000000?logo=x&logoColor=white)](https://x.com/VikramjitSarkar)
-[![Instagram](https://img.shields.io/badge/Instagram-@iam.vikramjit-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/iam.vikramjit/)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-bikramjitsarkar-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/bikramjitsarkar)
+**I created V AI, a coding AI that runs on your own PC, and Vikram-MTP, which makes it write faster.**
 
-## 🚀 My AI models
+I am a software developer. I build AI models, apps, games and software.
 
-| Model | What it is |
-|---|---|
-| [**V AI**](https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B) | My coding AI, fine-tuned from Qwen 4 35B. It runs on your own PC, works with coding tools and reads images. It solved 79% of my coding test, against 76% for the base model. [Download for llama.cpp and LM Studio](https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF) |
-| [**Vikram-MTP**](https://huggingface.co/bikramjitsarkar/Qwen4-35B-A3B-Vikram-MTP-16GB-GGUF) | A 1 GB helper file that makes Qwen 4 35B write faster on 16GB graphics cards. In my code test on an RTX 4080 SUPER it reached 167.9 tokens per second, against 86.7 without MTP. [Commands and results](https://github.com/VikramjitSarkar/qwen4-35b-16gb-llamacpp) |
+[![Download V AI](https://img.shields.io/badge/Download-V%20AI-00907a?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF)
+[![Download Vikram-MTP](https://img.shields.io/badge/Download-Vikram--MTP-257de0?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/bikramjitsarkar/Qwen4-35B-A3B-Vikram-MTP-16GB-GGUF)
 
-Both are free to download.
+[YouTube](https://www.youtube.com/@IamVikramjit) · [Website](https://vikramjitsarkar.github.io) · [Hugging Face](https://huggingface.co/bikramjitsarkar) · [X](https://x.com/VikramjitSarkar) · [Instagram](https://www.instagram.com/iam.vikramjit/)
 
-## 🔬 What I'm researching now
+</div>
 
-**A local engine for huge Mixture-of-Experts (MoE) models on everyday hardware.**
+## V AI
 
-Models like Qwen 3.8 177B are far bigger than a normal PC's memory, but only a small slice of them (10 of 512 experts) works on each token. My engine builds on llama.cpp and tunes itself to the machine it runs on:
+V AI is my coding model. It runs on your own PC, so there is no account, no monthly fee, and your code stays on your machine.
 
-- **Expert placement:** finds how many expert layers fit on the GPU (`-ncmoe`) and keeps the rest in RAM
-- **SSD streaming:** reads cold experts from the SSD with `mmap` when the model is bigger than RAM + VRAM
-- **Cache reuse:** never re-reads a prompt it has already seen (agentic coding re-sends the same context constantly)
-- **One app:** chat, coding agents with tools, and an OpenAI-compatible API, all offline
+- **Made for coding.** Trained on coding and bug-fixing problems that a model gets right only some of the time.
+- **Works with your tools.** Coding agents, web, browser and file tasks.
+- **Reads images.** Send it a screenshot, a design or a photo.
+- **Free to use.** Apache 2.0, for personal and commercial work.
 
-It's in active development. Results and releases will land here and on YouTube.
+### Made by V AI
 
-## 🆕 Latest updates
+Each one came from a single prompt, on the first try, with no edits.
 
-- **Nov 2026:** Ran **Qwen 3.8 Flash Next 177B (76 GB)** on a 16GB GPU with plain llama.cpp: 2.5 hours, no crash, built a full website. [Video](https://youtu.be/5zDrZ5MRZgM) · [llama.cpp discussion](https://github.com/ggml-org/llama.cpp/discussions/32762) · [Hugging Face results](https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/discussions/79)
-- **Oct 2026:** [Trained my own AI on a MacBook Pro M5](https://youtu.be/zM2mLK4g8sw) with Apple MLX + LoRA, a free step-by-step lesson
-- **Oct 2026:** [A 35B model on a 16GB GPU at ~80 tok/s](https://youtu.be/ZypAda9_w-c) (Qwen 3.6 35B-A3B, MoE offload)
-- **Oct 2026:** [5 months of local AI coding on a 32GB MacBook](https://youtu.be/P_zM6ViunxA): Qwen 3.8 27B built a Minecraft clone from one prompt
-- **Oct 2026:** [DGX Spark vs Mac Studio M5 Ultra for local AI](https://youtu.be/tWgC0OA2RbQ): memory bandwidth decides it
-- **Oct 2026:** [Why your Mac crashes running local AI](https://youtu.be/fD8KuCMvtBU): it's the KV cache, not the model
+| Space game | 3D floating island | Budget app |
+|:---:|:---:|:---:|
+| <img src="assets/demo-game.png" alt="Star Courier, a space arcade game made by V AI"/> | <img src="assets/demo-island.png" alt="A 3D floating island at sunset made by V AI"/> | <img src="assets/demo-budget.png" alt="A budget app with charts made by V AI"/> |
+| 35 seconds | 47 seconds | 47 seconds |
 
-## 📊 Latest benchmark: a 177B model on a 16GB GPU
+### Test results
 
-**Qwen 3.8 Flash Next 177B (IQ3_XXS, 75.8 GB file) on an RTX 4080 SUPER 16GB + 32GB DDR5**, plain llama.cpp b11900 (CUDA), Windows 11. On paper it can't fit (16 + 32 = 48 GB for a 76 GB model). It runs because it's an MoE model and `mmap` streams the cold experts from the SSD.
+| Test | V AI | Its base model |
+|---|:---:|:---:|
+| Coding tasks solved | **127 of 160** | 122 of 160 |
+| Bugs fixed in a real app | **20 of 20** | 19 of 20 |
+| Writing speed, both with Vikram-MTP | **187 tokens/s** | 177 tokens/s |
+| Time for the full test | **31 min** | 36 min |
 
-```bash
-llama-server -m Qwen3.8-Flash-Next-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf --port 8090 -c 65536 -np 1 --jinja \
-  -ngl 99 --fit off -fa on -ctk q8_0 -ctv q8_0 --load-mode mmap --cache-ram 0 \
-  -b 2048 -ub 2048 --cache-reuse 256 -ncmoe 42 -t 12
-```
-
-| Setting (same 2K prompt) | Generation | VRAM |
-|---|---|---|
-| `--cpu-moe` (all experts in RAM) | 11.2 tok/s | |
-| `-ncmoe 42` | **15.2 tok/s (+36%)** | 13.2 GB |
-
-**2.5-hour agentic coding run (OpenCode, 39 model calls):**
-- 18.2 tok/s average generation (22.6 best), 32.7 tok/s prompt processing
-- RAM at 31.4 / 31.6 GB the whole time: no OOM, no crash
-- GPU only 24% busy (59 °C peak, ~124 Wh): for giant MoE models the bottleneck is RAM/SSD, not the GPU
-- `--cache-reuse` reused 1.08M tokens, saving about 9 hours
-- Built a full website from one prompt: **10/10** on the first try. Then its own "fix" round broke the card animation, and it reported "nothing broken" twice. It reads code; it never sees the page.
+My own tests on one PC: RTX 4080 SUPER 16GB and 32GB RAM, 4-bit files. The [V AI page](https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF#results) has all the numbers, including the tests where both scored the same.
 
 <details>
-<summary>Previous benchmark: Qwen 3.6 35B-A3B on the same 16GB GPU (~80 tok/s)</summary>
+<summary><b>Run V AI on your PC</b></summary>
 
-**Qwen 3.6 35B-A3B (UD-Q4_K_XL, 22.4 GB file) on an RTX 4080 SUPER 16GB + 32GB RAM**, llama.cpp b11900, MoE experts offloaded to RAM (`-ncmoe 16`, 64K context, q8_0 KV cache):
+<br>
 
-| Prompt tokens | Prompt processing | Time to first token | Generation |
-|---|---|---|---|
-| 2,056 | 1,782 tok/s | 1.15 s | 79.6 tok/s |
-| 8,303 | 1,829 tok/s | 4.5 s | 80.5 tok/s |
-| 20,964 | 2,068 tok/s | 10.1 s | 77.4 tok/s |
+You need [llama.cpp](https://github.com/ggml-org/llama.cpp/releases), build b13043 or newer. These settings are for a 16GB graphics card with 32GB RAM.
 
-Same model on the MacBook Pro M5 32GB: ~40 tok/s (vs ~17 tok/s for a dense 27B).
-Full config and discussion: [Hugging Face thread](https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF/discussions/31)
+```bash
+hf download bikramjitsarkar/V-AI-35B-A3B-GGUF V-AI-35B-A3B-v2-Q4_K_M.gguf --local-dir .
+```
+
+```bash
+llama-server -m V-AI-35B-A3B-v2-Q4_K_M.gguf --spec-type draft-mtp --spec-draft-n-max 4 -ngl 99 --n-cpu-moe 32 --moe-cache-mib 5632 --moe-cache-cpu-share 0.5 -c 16384 -b 512 -ub 512 -fa on -ctk q8_0 -ctv q8_0 --load-mode none -np 1 --jinja --port 8080
+```
+
+Then open `http://localhost:8080` and start chatting.
 
 </details>
 
-## 🛠️ Things built with local AI
+## Vikram-MTP
 
-| Repo | What it is |
+Vikram-MTP is a 1 GB helper file for 16GB graphics cards. It guesses the next words and the main model checks every guess, so the text comes out faster. It works with V AI and with its base model.
+
+| Code test on an RTX 4080 SUPER 16GB | Speed |
+|---|:---:|
+| Base model without MTP | 87 tokens/s |
+| Base model with Vikram-MTP | **168 tokens/s** |
+
+V AI already has its own MTP inside. In its own test it wrote at 178 tokens/s without any extra file, and at 187 with Vikram-MTP.
+
+[Download](https://huggingface.co/bikramjitsarkar/Qwen4-35B-A3B-Vikram-MTP-16GB-GGUF) · [Commands and all results](https://github.com/VikramjitSarkar/qwen4-35b-16gb-llamacpp)
+
+## V Studio
+
+My app for running AI on your own computer. Coming soon.
+
+## More projects
+
+| Project | What it is |
 |---|---|
-| [free-local-ai-coding-mac](https://github.com/VikramjitSarkar/free-local-ai-coding-mac) | Free local AI coding agent on a Mac: LM Studio + OpenCode config, commands and fixes |
-| [qwen3.8-minecraft](https://github.com/VikramjitSarkar/qwen3.8-minecraft) | Three.js Minecraft clone written by Qwen 3.8 27B running locally on a MacBook Pro M5 |
-| [qwen3.8-universe](https://github.com/VikramjitSarkar/qwen3.8-universe) | Interactive universe website written by Qwen 3.8 27B, fully offline |
-| [VikramjitSarkar.github.io](https://github.com/VikramjitSarkar/VikramjitSarkar.github.io) | My website: every local AI test, with results |
+| [Free AI coding on a Mac](https://github.com/VikramjitSarkar/free-local-ai-coding-mac) | Setup, commands and fixes for a free coding agent |
+| [Local AI settings](https://github.com/VikramjitSarkar/local-llm-configs) | My tested settings, including a 177B model on a 16GB graphics card |
+| [Block world game](https://github.com/VikramjitSarkar/qwen3.8-minecraft) | A 3D browser game written by an AI running on a MacBook |
+| [Universe website](https://github.com/VikramjitSarkar/qwen3.8-universe) | An interactive space website written by an AI running offline |
+| [My website](https://vikramjitsarkar.github.io) | All my local AI tests and results |
 
-## 🧰 What I work with
+**What I work with:** llama.cpp, MLX, LM Studio, OpenCode, ComfyUI, Python, Rust, Flutter, iOS, Android, Next.js and Firebase.
 
-**Local AI:** llama.cpp · LM Studio · oMLX / MLX · Ollama · OpenCode · ComfyUI
-**Apps:** Flutter · iOS · Android · Next.js · Firebase
-**Tools:** Python · Rust · ffmpeg · Playwright · HyperFrames
-
-## 📫 Contact
+## Contact
 
 - Collabs and business: thevikeffect@gmail.com
-- 📫 Email: bikramjitsarkar2@gmail.com
-- Whatsapp: +919830753207
-- 💞️ Open to collaborating on Flutter and local-AI projects
+- Email: bikramjitsarkar2@gmail.com
+- WhatsApp: +919830753207
+
+---
+
+### Credits
+
+<sub>V AI is fine-tuned from [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) by the Qwen team (Apache 2.0). Vikram-MTP is made from the MTP layer of the same model, using [Unsloth's GGUF files](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF). Both run on [llama.cpp](https://github.com/ggml-org/llama.cpp). Some training tasks come from [MBPP](https://huggingface.co/datasets/google-research-datasets/mbpp) (CC BY 4.0). The block world game and the universe website were written by Qwen 3.8 27B.</sub>
