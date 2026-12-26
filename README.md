@@ -10,6 +10,7 @@ I am a software developer. I build AI models, apps, games and software.
 
 [![Download V AI](https://img.shields.io/badge/Download-V%20AI-00907a?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF)
 [![Download Vikram-MTP](https://img.shields.io/badge/Download-Vikram--MTP-257de0?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/bikramjitsarkar/Qwen4-35B-A3B-Vikram-MTP-16GB-GGUF)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/bikramjitsk)
 
 [YouTube](https://www.youtube.com/@IamVikramjit) · [Website](https://vikramjitsarkar.github.io) · [Hugging Face](https://huggingface.co/bikramjitsarkar) · [X](https://x.com/VikramjitSarkar) · [Instagram](https://www.instagram.com/iam.vikramjit/)
 
@@ -74,7 +75,7 @@ Vikram-MTP is a 1 GB helper file for 16GB graphics cards. It guesses the next wo
 
 V AI already has its own MTP inside. In its own test it wrote at 178 tokens/s without any extra file, and at 187 with Vikram-MTP.
 
-[Download](https://huggingface.co/bikramjitsarkar/Qwen4-35B-A3B-Vikram-MTP-16GB-GGUF) · [Commands and all results](https://github.com/VikramjitSarkar/qwen4-35b-16gb-llamacpp)
+[Download](https://huggingface.co/bikramjitsarkar/Qwen4-35B-A3B-Vikram-MTP-16GB-GGUF) · [Commands and all results](https://github.com/VikramjitSarkar/vikram-mtp)
 
 ## V Studio
 
