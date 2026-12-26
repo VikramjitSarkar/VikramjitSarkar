@@ -95,8 +95,6 @@ My app for running AI on your own computer. Coming soon.
 ## Contact
 
 - Collabs and business: thevikeffect@gmail.com
-- Email: bikramjitsarkar2@gmail.com
-- WhatsApp: +919830753207
 
 ---
 
