@@ -10,6 +10,15 @@ I research new open AI models and how to run them on normal machines: a **MacBoo
 [![Instagram](https://img.shields.io/badge/Instagram-@iam.vikramjit-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/iam.vikramjit/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-bikramjitsarkar-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/bikramjitsarkar)
 
+## 🚀 My AI models
+
+| Model | What it is |
+|---|---|
+| [**V AI**](https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B) | My coding AI, fine-tuned from Qwen 4 35B. It runs on your own PC, works with coding tools and reads images. It solved 79% of my coding test, against 76% for the base model. [Download for llama.cpp and LM Studio](https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF) |
+| [**Vikram-MTP**](https://huggingface.co/bikramjitsarkar/Qwen4-35B-A3B-Vikram-MTP-16GB-GGUF) | A 1 GB helper file that makes Qwen 4 35B write faster on 16GB graphics cards. In my code test on an RTX 4080 SUPER it reached 167.9 tokens per second, against 86.7 without MTP. [Commands and results](https://github.com/VikramjitSarkar/qwen4-35b-16gb-llamacpp) |
+
+Both are free to download.
+
 ## 🔬 What I'm researching now
 
 **A local engine for huge Mixture-of-Experts (MoE) models on everyday hardware.**
