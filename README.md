@@ -6,9 +6,10 @@
 
 **I created V AI, a coding AI that runs on your own PC, and Vikram-MTP, which makes it write faster.**
 
-I am a software developer. I build AI models, apps, games and software.
+I am Bikramjit Sarkar, and people know me as Vikramjit. I am a software developer. I build AI models, apps, games and software.
 
 [![Download V AI](https://img.shields.io/badge/Download-V%20AI-00907a?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF)
+[![Download V AI Lite](https://img.shields.io/badge/New-V%20AI%20Lite%202--bit-0E9F8E?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/bikramjitsarkar/V-AI-Lite-Qwen4-35B-A3B-2bit-GGUF)
 [![Download Vikram-MTP](https://img.shields.io/badge/Download-Vikram--MTP-257de0?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/bikramjitsarkar/Qwen4-35B-A3B-Vikram-MTP-16GB-GGUF)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/vikramjit)
 
@@ -25,6 +26,34 @@ V AI is my coding model. It runs on your own PC, so there is no account, no mont
 - **Reads images.** Send it a screenshot, a design or a photo.
 - **Free to use.** Apache 2.0, for personal and commercial work.
 
+### The V AI family
+
+| Model | Best for | Download |
+|---|---|:---:|
+| [**V AI Lite**](https://huggingface.co/bikramjitsarkar/V-AI-Lite-Qwen4-35B-A3B-2bit-GGUF) (new) | Speed and size together | 17.9 GB |
+| [**V AI Mini**](https://huggingface.co/bikramjitsarkar/V-AI-Mini-Qwen4-35B-A3B-2bit-GGUF) (new) | The smallest download | 15.0 GB |
+| [**V AI 4-bit and 8-bit**](https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF) | Fixing bugs, closest to the full model | from 32.7 GB |
+| [**V AI full model**](https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B) | Training it further, or making your own files | full size |
+
+### How I trained V AI
+
+1. **I looked for hard tasks.** I used coding and bug-fixing tasks that the base model solved only 1 to 3 times out of 4.
+2. **I checked every example.** 474 examples went into the training, and only answers that passed the tests were used.
+3. **I trained it at home,** on one PC, and then ran the same tests on V AI and its base model.
+
+### V AI Lite and V AI Mini: a 2-bit, BitNet-style hybrid
+
+BitNet models use only three values for a weight: −1, 0 and +1. That is called **ternary**. I trained V AI's 10,240 small experts that way first. Then I added a fourth value, **+2**. All four still fit in **2 bits**, and the model stays closer to the original. So V AI Lite and Mini are trained hybrids: ternary, plus one more value.
+
+<img src="assets/v-ai-two-bit.png" alt="How a weight becomes 2-bit in V AI Lite: the ternary values -1, 0 and +1, plus a fourth value, +2" width="100%"/>
+
+- **The teacher was V AI itself.** Each expert practised until it gave nearly the same answers with only 2 bits. It took 7 hours for all 40 layers.
+- **It stayed close.** V AI Lite picks the same next word as V AI 4-bit 91.3% of the time. Plain ternary without training was at 85.3%.
+- **It is good at coding.** V AI Lite solved 128 of 160 coding tasks and V AI Mini 127. The base model solved 122.
+- **It is fast.** On the same card, V AI Lite reads long prompts 6 times faster than V AI 4-bit and writes code 1.5 times faster in my speed test.
+
+[How it was trained, step by step](https://huggingface.co/bikramjitsarkar/V-AI-Lite-Qwen4-35B-A3B-2bit-GGUF#how-v-ai-lite-was-trained-and-made-small)
+
 ### Made by V AI
 
 Each one came from a single prompt, on the first try, with no edits.
@@ -34,7 +63,7 @@ Each one came from a single prompt, on the first try, with no edits.
 | <img src="assets/demo-game.png" alt="Star Courier, a space arcade game made by V AI"/> | <img src="assets/demo-island.png" alt="A 3D floating island at sunset made by V AI"/> | <img src="assets/demo-budget.png" alt="A budget app with charts made by V AI"/> |
 | 35 seconds | 47 seconds | 47 seconds |
 
-### Test results
+### Test results, V AI 4-bit
 
 | Test | V AI | Its base model |
 |---|:---:|:---:|
@@ -101,4 +130,4 @@ My app for running AI on your own computer. Coming soon.
 
 ### Credits
 
-<sub>V AI is fine-tuned from [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) by the Qwen team (Apache 2.0). Vikram-MTP is made from the MTP layer of the same model, using [Unsloth's GGUF files](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF). Both run on [llama.cpp](https://github.com/ggml-org/llama.cpp). Some training tasks come from [MBPP](https://huggingface.co/datasets/google-research-datasets/mbpp) (CC BY 4.0). The block world game and the universe website were written by Qwen 3.8 27B.</sub>
+<sub>V AI, V AI Lite and V AI Mini are fine-tuned from [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) by the Qwen team (Apache 2.0). Vikram-MTP is made from the MTP layer of the same model, using [Unsloth's GGUF files](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF). They all run on [llama.cpp](https://github.com/ggml-org/llama.cpp). Some training tasks come from [MBPP](https://huggingface.co/datasets/google-research-datasets/mbpp) (CC BY 4.0). The 2-bit idea comes from Microsoft's BitNet research. The block world game and the universe website were written by Qwen 3.8 27B.</sub>
