@@ -8,7 +8,7 @@
 
 I am Bikramjit Sarkar, and people know me as Vikramjit. I am a software developer. I build AI models, apps, games and software.
 
-[![Get V Studio](https://img.shields.io/badge/Get%20V%20Studio-Free-FFD21F?style=for-the-badge&logo=apple&logoColor=black)](https://myvstudio.xyz/download.html)
+[![Get V Studio](https://img.shields.io/badge/Get%20V%20Studio-Free-FFD21F?style=for-the-badge&logoColor=black)](https://myvstudio.xyz/download.html)
 [![Download V AI](https://img.shields.io/badge/Download-V%20AI-00907a?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF)
 [![Download V AI Lite](assets/badge-v-ai-lite.svg)](https://huggingface.co/bikramjitsarkar/V-AI-Lite-Qwen4-35B-A3B-2bit-GGUF)
 [![Download Vikram-MTP](https://img.shields.io/badge/Download-Vikram--MTP-257de0?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/bikramjitsarkar/Qwen4-35B-A3B-Vikram-MTP-16GB-GGUF)
@@ -22,7 +22,9 @@ I am Bikramjit Sarkar, and people know me as Vikramjit. I am a software develope
 
 <a href="https://myvstudio.xyz"><img src="assets/v-studio.png" alt="V Studio. Make apps with AI on your own computer." width="100%"/></a>
 
-**Say what you want, and V Studio builds it.** A website, a phone app, a game, a tool or a document. The AI runs on your own computer. It builds in its own folder, opens what it made, checks it and fixes what is wrong.
+**I proudly present V Studio, a tool for all your vibe coding needs, where your local AI finally works the way it is supposed to.**
+
+Say what you want, and V Studio builds it. A website, a phone app, a game, a tool or a document. The AI runs on your own computer. It builds in its own folder, opens what it made, checks it and fixes what is wrong.
 
 - **Free.** No account, no daily limit and no monthly bill.
 - **Runs every V AI.** V AI Mini, Lite, 4-bit and 8-bit. V Studio looks at your computer and picks the one that fits.
@@ -32,9 +34,11 @@ I am Bikramjit Sarkar, and people know me as Vikramjit. I am a software develope
 
 <img src="assets/v-studio-at-work.png" alt="V Studio with V AI Lite: it looks at the page it made and corrects a title that was too wide" width="100%"/>
 
-**[Download for Mac](https://github.com/VikramjitSarkar/vstudio/releases/latest/download/V-Studio-Mac.dmg)** (Apple chip, macOS 13 or newer) · [Website](https://myvstudio.xyz) · [GitHub page](https://github.com/VikramjitSarkar/vstudio)
+**[Download for Mac](https://github.com/VikramjitSarkar/vstudio/releases/latest/download/V-Studio-Mac.dmg)** (Apple chip, macOS 13 or newer) · **[Download for Windows](https://github.com/VikramjitSarkar/vstudio/releases/latest/download/V-Studio-Windows.exe)** (Windows 11, 64-bit)
 
-Windows and Linux are coming.
+[Website](https://myvstudio.xyz) · [GitHub page](https://github.com/VikramjitSarkar/vstudio)
+
+The Windows version is brand new. Windows may show "Windows protected your PC", because the installer has no paid certificate yet: choose **More info**, then **Run anyway**. Linux is coming.
 
 ## V AI
 
@@ -98,7 +102,7 @@ My own tests on one PC: RTX 4080 SUPER 16GB and 32GB RAM, 4-bit files. The [V AI
 
 <br>
 
-On a Mac, the easy way is [V Studio](https://myvstudio.xyz): no commands needed. To run V AI yourself, on any computer:
+On a Mac or Windows 11, the easy way is [V Studio](https://myvstudio.xyz): no commands needed. To run V AI yourself, on any computer:
 
 You need [llama.cpp](https://github.com/ggml-org/llama.cpp/releases), build b13043 or newer. These are the settings from my PC. Change them freely for yours. The model does not have to fit on your graphics card, because llama.cpp shares it with your RAM and SSD.
 
